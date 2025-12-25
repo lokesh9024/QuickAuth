@@ -23,6 +23,7 @@ public class Users {
 @GeneratedValue(strategy=GenerationType.IDENTITY)
 public Long userId;
 public String email;
+public String otp;
 public String username;
 public String password;
 public boolean verified;
